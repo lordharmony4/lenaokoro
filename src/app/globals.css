@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-sand font-sans text-base leading-relaxed text-ink antialiased;
+  }
+  ::selection {
+    @apply bg-clay/30;
+  }
+  :focus-visible {
+    @apply outline outline-2 outline-offset-4 outline-clay;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .eyebrow {
+    @apply text-xs font-medium uppercase tracking-eyebrow text-clay-dark;
+  }
+  .heading {
+    @apply font-serif font-medium leading-[1.05] tracking-tight;
+  }
+  .container-page {
+    @apply mx-auto w-full max-w-page px-6 sm:px-10;
+  }
+  .section-y {
+    @apply py-24 sm:py-32;
+  }
+}
